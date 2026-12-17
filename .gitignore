@@ -1,0 +1,23 @@
+# Firebase & Keystore files
+google-services.json
+app/google-services.json
+*.jks
+*.keystore
+
+# Android Studio / Gradle
+/local.properties
+.gradle/
+/build/
+/.idea/
+.DS_Store
+/captures
+.externalNativeBuild
+.cxx
+
+google-services.json
+local.properties
+*.jks
+*.keystore
+
+google-services.json
+local.properties
